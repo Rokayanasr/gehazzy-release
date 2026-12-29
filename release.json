@@ -1,10 +1,10 @@
 {
-  "version": "1.3.0",
-  "date": "2026-12-28",
+  "version": "1.4.0",
+  "date": "2026-12-29",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.3.0.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.4.0.apk",
   "notes": {
-    "ar": "الأبلكيشن بقى أصغر من النص، وبيفتح بالعربي ومش هيخرجك من حسابك. شوفي أشكال الستاير وقماشها، ونزّلي خطتك ملف إكسل جاهز للطباعة، وصفحة القطعة بقت أرتب.",
-    "en": "The app is less than half the size, opens in Arabic and keeps you signed in. See curtain looks and the fabric they need, download your plan as an Excel file ready to print, and enjoy a tidier item page."
+    "ar": "زرار «ضيفي» بقى ثابت ومش بيختفي. واختاري كام حاجة من «عايزة» أو «عندي» وشوفي مجموعهم كام.",
+    "en": "The Add button now always stays on screen. Pick a few pieces in “I want” or “I have” and see what they cost together."
   }
 }
