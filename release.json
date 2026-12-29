@@ -1,10 +1,10 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "date": "2026-12-29",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.7.1.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.7.2.apk",
   "notes": {
-    "ar": "لو عايزة أكتر من واحدة من نفس الحاجة، هتشوفي إجمالي سعرهم، وتحته سعر الواحدة.",
-    "en": "When you want more than one of a piece, you see what they cost together, with the price of one below."
+    "ar": "لو كانت بتطلعلك «مش عارفين نوصل»، دلوقتي جهازي بيلاقي طريق تاني لوحده. ولو لسه بيصحى، هيقولك.",
+    "en": "If you were seeing “We can’t reach Gehazzy”, it now finds another way by itself. And when it is still waking up, it tells you."
   }
 }
