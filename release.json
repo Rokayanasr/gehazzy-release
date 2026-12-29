@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "date": "2026-12-29",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.4.0.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.5.0.apk",
   "notes": {
-    "ar": "زرار «ضيفي» بقى ثابت ومش بيختفي. واختاري كام حاجة من «عايزة» أو «عندي» وشوفي مجموعهم كام.",
-    "en": "The Add button now always stays on screen. Pick a few pieces in “I want” or “I have” and see what they cost together."
+    "ar": "اسحبي أي حاجة في «عايزة» أو «عندي» يمين أو شمال عشان تشيليها. وكمان زرار «ضيفي» بقى ثابت، وتقدري تختاري كام حاجة وتشوفي مجموعهم.",
+    "en": "Swipe any piece in “I want” or “I have” to remove it. The Add button now always stays on screen, and you can pick a few pieces to see what they cost together."
   }
 }
