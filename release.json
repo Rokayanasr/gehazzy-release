@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "date": "2026-12-29",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.6.0.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.6.1.apk",
   "notes": {
-    "ar": "بقى فيه سطر «تحديث الأبلكيشن» في صفحة «أنا». لو دوستي «بعدين»، هتلاقي التحديث مستنيكي هناك.",
-    "en": "There is now an “App updates” row in Me. If you tap Later, the update waits for you there."
+    "ar": "السحب مبقاش يفتح وإنتي بتنزلي في الليستة. عشان تشيلي حاجة: دوسي عليها دوسة طويلة، وبعدين اسحبيها يمين أو شمال.",
+    "en": "Swiping no longer opens while you scroll. To remove a piece, hold it, then swipe it to either side."
   }
 }
