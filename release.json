@@ -1,10 +1,10 @@
 {
-  "version": "1.7.2",
-  "date": "2026-12-29",
+  "version": "1.8.1",
+  "date": "2026-12-30",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.7.2.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.1.apk",
   "notes": {
-    "ar": "لو كانت بتطلعلك «مش عارفين نوصل»، دلوقتي جهازي بيلاقي طريق تاني لوحده. ولو لسه بيصحى، هيقولك.",
-    "en": "If you were seeing “We can’t reach Gehazzy”, it now finds another way by itself. And when it is still waking up, it tells you."
+    "ar": "بقى عندنا إشعارات! الجديد هيخبّط على بابك، وكله محفوظ عند الجرس في البيت. وليستاتك بتفضل قدامك لما النت يفصل.",
+    "en": "We now have notifications! News knocks on your door, and it all stays under the bell on Home. Your lists also stay with you when the internet drops."
   }
 }
