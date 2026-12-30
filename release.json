@@ -1,10 +1,10 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "date": "2026-12-30",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.2.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.3.apk",
   "notes": {
-    "ar": "صلّحنا التحميل اللي كان بيطوّل ومبيخلصش، وبقيتي تقدري تسحبي أي صفحة لتحت عشان تتحدّث.",
-    "en": "We fixed the loading that never ended, and you can now pull any page down to refresh it."
+    "ar": "الإشعارات بقت تظهرلك وإنتي جوه التطبيق كمان، وصلّحنا التحميل اللي كان بيطوّل ومبيخلصش.",
+    "en": "Notifications now show while you are in the app too, and we fixed the loading that never ended."
   }
 }
