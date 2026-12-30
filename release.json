@@ -1,10 +1,10 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "date": "2026-12-30",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.1.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.2.apk",
   "notes": {
-    "ar": "بقى عندنا إشعارات! الجديد هيخبّط على بابك، وكله محفوظ عند الجرس في البيت. وليستاتك بتفضل قدامك لما النت يفصل.",
-    "en": "We now have notifications! News knocks on your door, and it all stays under the bell on Home. Your lists also stay with you when the internet drops."
+    "ar": "صلّحنا التحميل اللي كان بيطوّل ومبيخلصش، وبقيتي تقدري تسحبي أي صفحة لتحت عشان تتحدّث.",
+    "en": "We fixed the loading that never ended, and you can now pull any page down to refresh it."
   }
 }
