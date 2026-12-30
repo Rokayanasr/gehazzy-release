@@ -1,10 +1,10 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "date": "2026-12-30",
   "sizeMB": 31,
-  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.3.apk",
+  "apk": "https://raw.githubusercontent.com/Rokayanasr/gehazzy-release/apk/Gehazzy-1.8.4.apk",
   "notes": {
-    "ar": "الإشعارات بقت تظهرلك وإنتي جوه التطبيق كمان، وصلّحنا التحميل اللي كان بيطوّل ومبيخلصش.",
-    "en": "Notifications now show while you are in the app too, and we fixed the loading that never ended."
+    "ar": "شغّلي الإشعارات من صفحة الجرس، عشان الجديد يوصلك أول بأول.",
+    "en": "Turn notifications on from the bell page, so news reaches you."
   }
 }
